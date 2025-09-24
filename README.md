@@ -153,27 +153,6 @@ For production deployment, consider:
 - Scale with load balancers and container orchestration
 - Implement proper authentication and rate limiting
 
-## 📚 Technologies Used
-
-- **Data Processing**: Pandas, NumPy
-- **Machine Learning**: Scikit-learn
-- **Visualization**: Matplotlib, Seaborn
-- **Web Framework**: FastAPI
-- **Data Validation**: Pydantic
-- **Development**: Jupyter, Python 3.8+
-
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Add tests
-5. Submit a pull request
-
-## 📄 License
-
-This project is open source and available under the MIT License.
 
 ---
 
-**Note**: This project uses the Titanic dataset for educational purposes. The model is trained on historical data and should not be used for any real-world safety applications.
